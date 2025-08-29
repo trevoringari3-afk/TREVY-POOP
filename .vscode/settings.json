@@ -1,0 +1,10 @@
+{
+    "inlineChat.finishOnType": false,
+    "python-envs.pythonProjects": [
+        {
+            "path": "poop class.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}
